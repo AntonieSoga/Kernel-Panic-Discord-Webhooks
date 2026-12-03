@@ -1,12 +1,12 @@
 {
-    "TheHackerNews": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+    "TheHackerNews": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
     "KrebsOnSecurity": "https://krebsonsecurity.com/2026/01/kimwolf-botnet-lurking-in-corporate-govt-networks/",
     "ThreatPost": "https://threatpost.com/student-loan-breach-exposes-2-5m-records/180492/",
     "NVD-Analyzed": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2008-4302",
-    "Unit42": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
+    "Unit42": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
     "CERT-CC": "https://kb.cert.org/vuls/id/604762",
-    "KDnuggets": "https://www.kdnuggets.com/10-github-repositories-to-master-sql-for-data-science",
-    "TowardsDataScience": "https://towardsdatascience.com/bayesian-vecm-for-long-term-brand-effects-explained-and-stress-tested/",
-    "MachineLearningMastery": "https://machinelearningmastery.com/build-a-lightweight-llm-evaluation-harness-in-python/",
+    "KDnuggets": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu",
+    "TowardsDataScience": "https://towardsdatascience.com/the-quantum-computing-stack-explained/",
+    "MachineLearningMastery": "https://machinelearningmastery.com/calibrating-scikit-llm-classifiers-knowing-when-to-trust-an-llm-prediction/",
     "Reddit-DataScience": "https://www.reddit.com/r/datascience/comments/1xxgqjz/weekly_entering_transitioning_thread_16_nov_2026/"
 }
