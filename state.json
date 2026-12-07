@@ -7,6 +7,6 @@
     "CERT-CC": "https://kb.cert.org/vuls/id/604762",
     "KDnuggets": "https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end",
     "TowardsDataScience": "https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/",
-    "MachineLearningMastery": "https://machinelearningmastery.com/continuous-batching-and-scheduling/",
+    "MachineLearningMastery": "https://machinelearningmastery.com/kv-cache-memory-management/",
     "Reddit-DataScience": "https://www.reddit.com/r/datascience/comments/1xxgqjz/weekly_entering_transitioning_thread_16_nov_2026/"
 }
