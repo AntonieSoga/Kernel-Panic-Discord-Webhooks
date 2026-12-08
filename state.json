@@ -1,12 +1,12 @@
 {
-    "TheHackerNews": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+    "TheHackerNews": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
     "KrebsOnSecurity": "https://krebsonsecurity.com/2026/01/kimwolf-botnet-lurking-in-corporate-govt-networks/",
     "ThreatPost": "https://threatpost.com/student-loan-breach-exposes-2-5m-records/180492/",
     "NVD-Analyzed": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2008-4302",
     "Unit42": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
-    "CERT-CC": "https://kb.cert.org/vuls/id/604762",
-    "KDnuggets": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
-    "TowardsDataScience": "https://towardsdatascience.com/pip-vs-poetry-vs-uv-tested-uv-wins-cached-installs-at-689-seconds/",
-    "MachineLearningMastery": "https://machinelearningmastery.com/measuring-and-reducing-catastrophic-forgetting-when-you-fine-tune-a-small-llm/",
+    "CERT-CC": "https://kb.cert.org/vuls/id/691395",
+    "KDnuggets": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
+    "TowardsDataScience": "https://towardsdatascience.com/federated-learning-for-generative-ai-explained/",
+    "MachineLearningMastery": "https://machinelearningmastery.com/disaggregated-prefill-and-decode/",
     "Reddit-DataScience": "https://www.reddit.com/r/datascience/comments/1xxgqjz/weekly_entering_transitioning_thread_16_nov_2026/"
 }
