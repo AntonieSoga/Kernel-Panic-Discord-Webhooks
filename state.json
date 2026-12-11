@@ -1,12 +1,12 @@
 {
-    "TheHackerNews": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+    "TheHackerNews": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
     "KrebsOnSecurity": "https://krebsonsecurity.com/2026/01/kimwolf-botnet-lurking-in-corporate-govt-networks/",
     "ThreatPost": "https://threatpost.com/student-loan-breach-exposes-2-5m-records/180492/",
     "NVD-Analyzed": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2008-4302",
     "Unit42": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
     "CERT-CC": "https://kb.cert.org/vuls/id/691395",
-    "KDnuggets": "https://www.kdnuggets.com/running-a-sandboxed-coding-agent-a-practical-guide",
-    "TowardsDataScience": "https://towardsdatascience.com/i-measured-mumbais-reclaimed-land-from-space-mangroves-grew-55-more/",
+    "KDnuggets": "https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job",
+    "TowardsDataScience": "https://towardsdatascience.com/duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested/",
     "MachineLearningMastery": "https://machinelearningmastery.com/parallelism-for-inference/",
     "Reddit-DataScience": "https://www.reddit.com/r/datascience/comments/1xxgqjz/weekly_entering_transitioning_thread_16_nov_2026/"
 }
