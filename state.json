@@ -1,12 +1,12 @@
 {
-    "TheHackerNews": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+    "TheHackerNews": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
     "KrebsOnSecurity": "https://krebsonsecurity.com/2026/01/kimwolf-botnet-lurking-in-corporate-govt-networks/",
     "ThreatPost": "https://threatpost.com/student-loan-breach-exposes-2-5m-records/180492/",
     "NVD-Analyzed": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2008-4302",
-    "Unit42": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
-    "CERT-CC": "https://kb.cert.org/vuls/id/691395",
-    "KDnuggets": "https://www.kdnuggets.com/10-skills-plugins-and-mcp-servers-to-supercharge-claude-code",
-    "TowardsDataScience": "https://towardsdatascience.com/identical-correlation-matrices-hid-a-326-point-mlp-accuracy-gap/",
+    "Unit42": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+    "CERT-CC": "https://kb.cert.org/vuls/id/171529",
+    "KDnuggets": "https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way",
+    "TowardsDataScience": "https://towardsdatascience.com/how-to-fix-power-bi-matrix-totals-that-dont-match-the-column-sums/",
     "MachineLearningMastery": "https://machinelearningmastery.com/7-context-engineering-techniques-that-make-ai-agents-more-reliable/",
     "Reddit-DataScience": "https://www.reddit.com/r/datascience/comments/1xxgqjz/weekly_entering_transitioning_thread_16_nov_2026/"
 }
