@@ -1,5 +1,5 @@
 {
-    "TheHackerNews": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+    "TheHackerNews": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
     "KrebsOnSecurity": "https://krebsonsecurity.com/2026/01/kimwolf-botnet-lurking-in-corporate-govt-networks/",
     "ThreatPost": "https://threatpost.com/student-loan-breach-exposes-2-5m-records/180492/",
     "NVD-Analyzed": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2008-4302",
@@ -7,6 +7,6 @@
     "CERT-CC": "https://kb.cert.org/vuls/id/171529",
     "KDnuggets": "https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way",
     "TowardsDataScience": "https://towardsdatascience.com/how-to-fix-power-bi-matrix-totals-that-dont-match-the-column-sums/",
-    "MachineLearningMastery": "https://machinelearningmastery.com/7-context-engineering-techniques-that-make-ai-agents-more-reliable/",
+    "MachineLearningMastery": "https://machinelearningmastery.com/monitoring-a-production-ml-model-for-data-drift-with-evidently-and-scikit-learn/",
     "Reddit-DataScience": "https://www.reddit.com/r/datascience/comments/1xxgqjz/weekly_entering_transitioning_thread_16_nov_2026/"
 }
