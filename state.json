@@ -1,12 +1,12 @@
 {
-    "TheHackerNews": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+    "TheHackerNews": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
     "KrebsOnSecurity": "https://krebsonsecurity.com/2026/01/kimwolf-botnet-lurking-in-corporate-govt-networks/",
     "ThreatPost": "https://threatpost.com/student-loan-breach-exposes-2-5m-records/180492/",
     "NVD-Analyzed": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2008-4302",
-    "Unit42": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+    "Unit42": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
     "CERT-CC": "https://kb.cert.org/vuls/id/234332",
-    "KDnuggets": "https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict",
-    "TowardsDataScience": "https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/",
+    "KDnuggets": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
+    "TowardsDataScience": "https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles/",
     "MachineLearningMastery": "https://machinelearningmastery.com/evaluation-observability-and-cost-control/",
     "Reddit-DataScience": "https://www.reddit.com/r/datascience/comments/1xxgqjz/weekly_entering_transitioning_thread_16_nov_2026/"
 }
