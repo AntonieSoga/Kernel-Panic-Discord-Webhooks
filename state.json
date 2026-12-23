@@ -1,12 +1,12 @@
 {
-    "TheHackerNews": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+    "TheHackerNews": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
     "KrebsOnSecurity": "https://krebsonsecurity.com/2026/01/kimwolf-botnet-lurking-in-corporate-govt-networks/",
     "ThreatPost": "https://threatpost.com/student-loan-breach-exposes-2-5m-records/180492/",
     "NVD-Analyzed": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2008-4302",
     "Unit42": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
     "CERT-CC": "https://kb.cert.org/vuls/id/234332",
-    "KDnuggets": "https://www.kdnuggets.com/abacus-ai-for-business-automation",
-    "TowardsDataScience": "https://towardsdatascience.com/5-spark-43-features-you-can-use-now-from-asof-join-to-zip-reads/",
-    "MachineLearningMastery": "https://machinelearningmastery.com/compared-to-what-why-shap-can-mislead-you-on-imbalanced-data/",
+    "KDnuggets": "https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs",
+    "TowardsDataScience": "https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/",
+    "MachineLearningMastery": "https://machinelearningmastery.com/choosing-the-right-multi-agent-design-pattern-a-decision-tree-approach/",
     "Reddit-DataScience": "https://www.reddit.com/r/datascience/comments/1xxgqjz/weekly_entering_transitioning_thread_16_nov_2026/"
 }
