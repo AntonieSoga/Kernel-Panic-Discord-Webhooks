@@ -1,12 +1,12 @@
 {
-    "TheHackerNews": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+    "TheHackerNews": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
     "KrebsOnSecurity": "https://krebsonsecurity.com/2026/01/kimwolf-botnet-lurking-in-corporate-govt-networks/",
     "ThreatPost": "https://threatpost.com/student-loan-breach-exposes-2-5m-records/180492/",
     "NVD-Analyzed": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2008-4302",
-    "Unit42": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+    "Unit42": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
     "CERT-CC": "https://kb.cert.org/vuls/id/234332",
     "KDnuggets": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
     "TowardsDataScience": "https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/",
-    "MachineLearningMastery": "https://machinelearningmastery.com/choosing-the-right-multi-agent-design-pattern-a-decision-tree-approach/",
+    "MachineLearningMastery": "https://machinelearningmastery.com/vllm-quick-start/",
     "Reddit-DataScience": "https://www.reddit.com/r/datascience/comments/1xxgqjz/weekly_entering_transitioning_thread_16_nov_2026/"
 }
