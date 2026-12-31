@@ -1,12 +1,12 @@
 {
-    "TheHackerNews": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+    "TheHackerNews": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
     "KrebsOnSecurity": "https://krebsonsecurity.com/2026/01/kimwolf-botnet-lurking-in-corporate-govt-networks/",
     "ThreatPost": "https://threatpost.com/student-loan-breach-exposes-2-5m-records/180492/",
     "NVD-Analyzed": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2008-4302",
-    "Unit42": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
+    "Unit42": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
     "CERT-CC": "https://kb.cert.org/vuls/id/234332",
-    "KDnuggets": "https://www.kdnuggets.com/the-2027-tech-stack-for-vibe-coding",
-    "TowardsDataScience": "https://towardsdatascience.com/llm-written-prolog-knowledge-bases-beat-rag-0968-f1-to-0861/",
-    "MachineLearningMastery": "https://machinelearningmastery.com/teaching-ai-agents-to-say-i-dont-know-abstention-and-escalation-in-python/",
+    "KDnuggets": "https://www.kdnuggets.com/claude-code-ai-engineering-and-python-the-10-most-read-kdnuggets-articles-of-2026",
+    "TowardsDataScience": "https://towardsdatascience.com/train-a-291m-science-llm-from-scratch-on-a-laptop-and-30-of-gpus/",
+    "MachineLearningMastery": "https://machinelearningmastery.com/the-agentic-design-patterns-that-survived-2026-in-production/",
     "Reddit-DataScience": "https://www.reddit.com/r/datascience/comments/1xxgqjz/weekly_entering_transitioning_thread_16_nov_2026/"
 }
